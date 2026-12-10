@@ -1,11 +1,12 @@
 {
-  "version": "V0.1.21",
-  "versionCode": 10021,
+  "version": "V0.1.22",
+  "versionCode": 10022,
   "url": "https://github.com/M1isty/YTD-Download/releases/latest/download/YTD.apk",
-  "sha256": "a659fc3af382c5de44f49fbfc5fe9bea39a2d71d4d0b1bdda42e32d2319ba647",
+  "sha256": "857d44963802fa11d7bb5177b61bc0050b4cd3664c7e6630471801a79da7d570",
   "url32": "https://github.com/M1isty/YTD-Download/releases/latest/download/YTD_32bit.apk",
-  "sha256_32": "fbf6a9897ec95546a7fdfd5733eb93e73547f6094c4768d83e17008b327dd848",
+  "sha256_32": "cd7f98ef9624892fcf1c50bcba29060eb6c4214c87e59876c9827c81c19f641d",
   "notes": [
-    "IG 貼文 / 限時動態有多個項目時, 可勾選只下載其中幾個, 或按「只下載這個」單獨下載預覽中的那一個"
+    "IG / Threads / X 有影片時, 可選擇「影片要存成: 影片 或 圖片 (封面)」",
+    "照片與影片混合的貼文, 可一鍵「只選照片」或「只選影片」"
   ]
 }
