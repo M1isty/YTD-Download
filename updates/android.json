@@ -1,12 +1,11 @@
 {
-  "version": "V0.1.20",
-  "versionCode": 10020,
+  "version": "V0.1.21",
+  "versionCode": 10021,
   "url": "https://github.com/M1isty/YTD-Download/releases/latest/download/YTD.apk",
-  "sha256": "3193c038b42408dc7bdcef6cceb0fabc9f8bcfa44e7f465c4c28ef2ca752117a",
+  "sha256": "a659fc3af382c5de44f49fbfc5fe9bea39a2d71d4d0b1bdda42e32d2319ba647",
   "url32": "https://github.com/M1isty/YTD-Download/releases/latest/download/YTD_32bit.apk",
-  "sha256_32": "869a5c552c4b0e09d44c59ab54127957d6cc09261898a3d839b941be8feee3b6",
+  "sha256_32": "fbf6a9897ec95546a7fdfd5733eb93e73547f6094c4768d83e17008b327dd848",
   "notes": [
-    "新增「登入 YouTube」: YouTube Premium 會員下載音樂時改抓 YouTube Music 的 256kbps 高音質音軌",
-    "Spotify / Apple Music 等專輯、播放清單: 每首歌改為評分挑選, 優先選官方 Topic 頻道的正式音軌, 避開翻唱、現場版與 MV"
+    "IG 貼文 / 限時動態有多個項目時, 可勾選只下載其中幾個, 或按「只下載這個」單獨下載預覽中的那一個"
   ]
 }

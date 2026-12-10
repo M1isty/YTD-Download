@@ -1,9 +1,8 @@
 {
-  "version": "V0.1.18",
-  "file": "YTD_V0.1.18.zip",
-  "sha256": "cbfb554f7cbc83127e4ed3c3cea715b006953eb4098e9f9a091ff7637d5fdc2f",
+  "version": "V0.1.19",
+  "file": "YTD_V0.1.19.zip",
+  "sha256": "dcef001bdbacfa71c9474ef21f716b9821683c3bc9944aef3a9ee5d05827f2c1",
   "notes": [
-    "新增「登入 YouTube」: YouTube Premium 會員下載音樂時改抓 YouTube Music 的 256kbps 高音質音軌",
-    "Spotify / Apple Music 等專輯、播放清單: 每首歌改為評分挑選, 優先選官方 Topic 頻道的正式音軌, 避開翻唱、現場版與 MV"
+    "IG 貼文 / 限時動態有多個項目時, 可勾選只下載其中幾個, 或按「只下載這個」單獨下載預覽中的那一個"
   ]
 }
